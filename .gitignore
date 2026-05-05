@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+
+apps/*/node_modules/
+apps/*/dist/
+apps/*/.vite/
+apps/*/.turbo/
+
+*.tsbuildinfo
+.env
+.env.*

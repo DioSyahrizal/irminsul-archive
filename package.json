@@ -1,0 +1,14 @@
+{
+  "name": "irminsul-archive",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @irminsul-archive/web",
+    "build": "npm run build -w @irminsul-archive/web",
+    "preview": "npm run preview -w @irminsul-archive/web",
+    "lint": "npm run lint -w @irminsul-archive/web"
+  }
+}
